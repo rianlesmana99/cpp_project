@@ -1,0 +1,1 @@
+g++ "vector.cpp" -o "output/vector.exe" && "output/vector.exe"

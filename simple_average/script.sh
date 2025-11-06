@@ -1,0 +1,1 @@
+g++ main.cpp -o "output/main.exe" && "output/main.exe"
